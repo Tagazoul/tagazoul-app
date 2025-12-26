@@ -1,0 +1,38 @@
+---
+frontmatter: "true"
+title: "My Test Article"
+date: "2025-12-23"
+description: "This is a test article."
+---
+import { TooltipDemo } from '@/components/mdx/ThoughtBubble'
+import Image from "next/image"
+
+This is some **bold** and _italics_ text.
+ 
+This is a list in markdown:
+ 
+- One
+- Two
+- Three
+
+[test](https://google.com)
+
+<TooltipDemo />
+
+---
+**NOTE**
+
+---
+
+> [!NOTE]
+> Useful information that users should know, even when skimming content.
+
+Some text and `email@domain.com`
+```html
+    <html>
+      <head>
+      </head>
+    </html>
+```
+
+<Image src="/ai_stack_pp.png"  width={200} height={0} alt="Image" className="rounded-md object-cover mx-auto my-4" />

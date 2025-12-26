@@ -1,0 +1,26 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+  output   = "../lib/generated/prisma"
+}
+
+datasource db {
+  //provider = "sqlite"
+  provider  = "postgresql"
+}
+
+model Note {
+  id        Int      @id @default(autoincrement())
+  subject   String
+  content   String?
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+}
+
+model AIRequest {
+  id          Int      @id @default(autoincrement())
+  requestDate DateTime @default(now())
+  clientId    String   @default("anonymous")
+}
